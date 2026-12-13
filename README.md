@@ -1,4 +1,4 @@
-# 💤 LazyVim
+# nvim-config
 
-A starter template for [LazyVim](https://github.com/LazyVim/LazyVim).
-Refer to the [documentation](https://lazyvim.github.io/installation) to get started.
+My personal Neovim config, based on the [LazyVim starter template](github.com/LazyVim/starter)
+
